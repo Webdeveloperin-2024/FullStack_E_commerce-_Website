@@ -1,0 +1,19 @@
+@reference "tailwindcss";
+
+.customShadow{
+    box-shadow : 8px 0px 10px rgba(0,0,0,.1)
+}
+
+.userTable {
+    @apply bg-white pb-4
+}
+.userTable th {
+    @apply border border-slate-200 text-base font-medium
+}
+.userTable td {
+    @apply border border-slate-200 text-base text-center
+}
+
+.scrollbar-none::-webkit-scrollbar{
+        display:none
+}
