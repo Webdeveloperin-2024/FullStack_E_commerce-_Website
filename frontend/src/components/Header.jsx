@@ -149,7 +149,7 @@ const Header = () => {
           <div>
             {
               user?._id  ? (
-                <button  onClick={ handleLogout}  className="px-3 py-1 bg-red-600 rounded-full text-white hover:bg-red-700">Logout</button>
+                <button  onClick={ handleLogout}  className="px-3 py-1 bg-red-600 rounded-full text-white hover:bg-red-700 hover:cursor-pointer">Logout</button>
               ) : (
              <Link to={"/login"} className="px-3 py-1 bg-red-600 rounded-full text-white hover:bg-red-700">Login</Link>
               )

@@ -1,10 +1,24 @@
-import React from 'react'
+import React,{useEffect} from 'react'
 import SUCCESSIMAGE from "../assets/success.png"
 import {Link} from "react-router-dom"
-
+import SummaryApi from "../common/index"
 
 const Success = () => {
 
+useEffect(() => {
+
+    const clearCart = async () => {
+
+        await fetch(SummaryApi.clearCart.url, {
+            method: SummaryApi.clearCart.method,
+            credentials: "include"
+        })
+
+    }
+
+    clearCart()
+
+}, [])
 
   return (
 

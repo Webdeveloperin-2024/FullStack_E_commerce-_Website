@@ -67,7 +67,7 @@ const VerticalCardProduct = ({ category, heading }) => {
                        loadingList.map((product, index) => {
                   
                   return (
-                       <div className="w-full min-w-70  md:min-w-[320px] max-w-70 md:max-w-[320px]  bg-white shadow rounded-sm ">
+                       <div key={"verticalcardproduct"+index} className="w-full min-w-70  md:min-w-[320px] max-w-70 md:max-w-[320px]  bg-white shadow rounded-sm ">
               <div className="bg-slate-200 h-48 p-4 min-w-[280px] md:min-w-36.25 flex justify-center items-center animate-pulse">
                  
               </div>

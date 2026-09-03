@@ -39,7 +39,8 @@ const navigate = useNavigate()
     if (data.password === data.confirmPassword) {
       
          const dataResponse = await fetch(SummaryApi.signUP.url, {
-      method: SummaryApi.signUP.method,
+           method: SummaryApi.signUP.method,
+           credentials:"include",
       headers: {
         "content-type" : "application/json"
       },

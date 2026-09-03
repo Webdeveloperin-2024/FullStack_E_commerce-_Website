@@ -82,6 +82,10 @@ const SummaryApi = {
         url: `${backendDomin}/api/filter-product`,
         method : "post"
     },
+    clearCart: {
+    url: `${backendDomin}/api/clear-cart`,
+    method: "post"
+},
     payment: {
         url: `${backendDomin}/api/checkout`,
         method : "post"

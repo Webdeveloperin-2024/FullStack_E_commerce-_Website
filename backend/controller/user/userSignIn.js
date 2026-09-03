@@ -39,7 +39,7 @@ const token = await jwt.sign(tokenData,process.env.TOKEN_SECRET_KEY,{expiresIn :
 
              httpsOnly: true,
                 secure: true,
-                
+                sameSite:"None"
             }
             
             res.cookie("token",token,tokenOption).json({

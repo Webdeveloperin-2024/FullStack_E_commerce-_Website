@@ -17,11 +17,11 @@ const fetchCategoryProduct = async () => {
     const dataResponse = await response.json()
     setLoading(false)
     setCategoryProduct(dataResponse.data)
+    console.log("categoryproductcategorylist",dataResponse.data)
 }
-
     useEffect(() => {
-      fetchCategoryProduct()
-  },[])  
+    fetchCategoryProduct()
+},[])
 
     return (
       
@@ -39,7 +39,7 @@ const fetchCategoryProduct = async () => {
                         })
                        
                     ): (
-                        categoryProduct.map((product, index) => {
+                        categoryProduct?.map((product, index) => {
                     
                     return (
                         <Link to={"/product-category?category="+product?.category} key={product?.category+index} className="cursor-pointer ">

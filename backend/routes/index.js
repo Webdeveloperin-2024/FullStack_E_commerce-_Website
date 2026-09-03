@@ -24,7 +24,7 @@ const deleteAddToCartProduct = require("../controller/user/deleteAddToCartProduc
 const searchProduct = require("../controller/product/searchProduct.js")
 const  filterProductController = require("../controller/product/filterProduct.js")
 const paymentController = require("../controller/order/paymentController.js")
-
+const clearCartController = require("../controller/user/clearCartController");
 
 
 
@@ -55,7 +55,7 @@ router.get("/countAddToCartProduct",authToken,countAddToCartProduct)
 router.get("/view-card-product", authToken, addToCartViewProduct)
 router.post("/update-cart-product",authToken,updateAddToCartProduct)
 router.post("/delete-cart-product", authToken, deleteAddToCartProduct)
-
+router.post("/clear-cart", authToken, clearCartController);
 
 //payment and order
 router.post("/checkout",authToken,paymentController)

@@ -156,7 +156,7 @@ const urlCategoryListObject = {}  // hinweis zu input type:checkbox
               {
                 productCategory.map((categoryName,index) => {
                   return (
-                    <div className="flex items-center gap-3">
+                    <div key={"categoryproduct"+index} className="flex items-center gap-3">
                       <input type="checkbox" name ={"category"} id={categoryName?.value} checked={selectCategory[categoryName?.value]} value={categoryName?.value} onChange={handleSelectCategory}     />
                       <label htmlFor={categoryName?.value}>{categoryName?.label}</label>
                     </div>

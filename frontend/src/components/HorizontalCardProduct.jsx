@@ -67,7 +67,7 @@ const HorizontalCardProduct = ({ category, heading }) => {
                               loadingList.map((el, index) => {
                   
                   return (
-                       <div className="w-full min-w-70  md:min-w-[320px] max-w-70 md:max-w-[320px]  h-36 bg-white shadow rounded-sm flex">
+                       <div key={"horizontalcard"+index} className="w-full min-w-70  md:min-w-[320px] max-w-70 md:max-w-[320px]  h-36 bg-white shadow rounded-sm flex">
               <div className="bg-slate-200 h-full p-4 min-w-30 md:min-w-36.25 animate-pulse ">
                 
               </div>
